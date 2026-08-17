@@ -1,0 +1,23 @@
+00:00 +0: loading D:/business-os-main/test/features/onboarding/category_wizard_screen_test.dart
+00:00 +0 -1: loading D:/business-os-main/launch [E]
+  Failed to load "D:/business-os-main/launch": Does not exist.
+00:00 +0 -2: loading D:/business-os-main/flow [E]
+  Failed to load "D:/business-os-main/flow": Does not exist.
+00:00 +0 -3: loading D:/business-os-main/creates [E]
+  Failed to load "D:/business-os-main/creates": Does not exist.
+00:00 +0 -4: loading D:/business-os-main/a [E]
+  Failed to load "D:/business-os-main/a": Does not exist.
+00:00 +0 -5: loading D:/business-os-main/coffee [E]
+  Failed to load "D:/business-os-main/coffee": Does not exist.
+00:00 +0 -6: loading D:/business-os-main/store [E]
+  Failed to load "D:/business-os-main/store": Does not exist.
+00:00 +0 -7: loading D:/business-os-main/preview/ --machine  [E]
+  Failed to load "D:/business-os-main/preview/ --machine ": Does not exist.
+00:00 +0 -7: Some tests failed.
+
+Failing tests:
+  D:/business-os-main/a: loading D:/business-os-main/a
+  D:/business-os-main/coffee: loading D:/business-os-main/coffee
+  D:/business-os-main/creates: loading D:/business-os-main/creates
+  D:/business-os-main/flow: loading D:/business-os-main/flow
+  ... and 3 more

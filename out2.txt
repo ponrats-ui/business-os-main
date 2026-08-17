@@ -1,0 +1,28 @@
+00:00 +0: loading D:/business-os-main/test/features/onboarding/category_wizard_screen_test.dart
+00:00 +0: launch flow creates a coffee store preview
+CategoryWizardScreen: starting preview creation
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "พร้อมเปิดขายแล้ว": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/business-os-main/test/features/onboarding/category_wizard_screen_test.dart:42:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/business-os-main/test/features/onboarding/category_wizard_screen_test.dart line 42
+The test description was:
+  launch flow creates a coffee store preview
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -1: launch flow creates a coffee store preview [E]
+  Test failed. See exception logs above.
+  The test description was: launch flow creates a coffee store preview
+  
